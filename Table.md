@@ -1,0 +1,1 @@
+New table could be created by calling method AddTable of document with no arguments. It returns pointer to object of type Table.
