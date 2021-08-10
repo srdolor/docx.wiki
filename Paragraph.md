@@ -1,0 +1,1 @@
+New paragraph could be created by calling method AddParagraph of document with no arguments. It returns pointer to object of type Paragraph.
